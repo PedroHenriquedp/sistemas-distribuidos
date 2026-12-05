@@ -49,8 +49,6 @@ O último argumento do worker é a pausa por tarefa em milissegundos. O padrão 
 
 Para inspecionar diretamente pelo ZooKeeper, abra `C:\temp\apache-zookeeper-3.9.7-bin\bin\zkCli.cmd` e use `ls -R /folha/2026-11`, `get /folha/2026-11/fase` e `get /folha/2026-11/remessa`.
 
-## Teste de integração
-
-Após compilar, execute `python testes/integracao.py` com Python 3.10 ou superior e o mesmo JDK. O teste inicia um servidor temporário em uma porta local livre, interrompe duas JVMs, verifica a sucessão, confere cada valor do CSV e encerra os processos. Ele imprime os logs no terminal e descarta os dados temporários.
+## Documentação
 
 O [guia de implementação](COMO_FUNCIONA.md) explica os algoritmos, a origem nas práticas, as garantias e os limites do exemplo.
